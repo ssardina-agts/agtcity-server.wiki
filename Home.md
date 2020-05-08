@@ -18,7 +18,7 @@ The system depends on external `eishub`, which provides the generic `Percept` ty
     <url>https://raw.github.com/eishub/mvn-repo/master</url>
 </repository>
 ```
-This uses GitHub as a Maven repo](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063) with the Maven repo being [this one](https://github.com/eishub/mvn-repo).
+This uses [GitHub as a Maven repo](https://gist.github.com/fernandezpablo85/03cf8b0cd2e7d8527063) with the Maven repo being [this one](https://github.com/eishub/mvn-repo).
 
 
 
